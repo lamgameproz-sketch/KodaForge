@@ -10,7 +10,15 @@ Trang tải chính thức của KodaForge.
 
 ## Release
 
-Các file installer được lưu trong thư mục `.exe/` và danh sách được mô tả trong `releases.json`.
+Installer binary được upload dưới GitHub Release asset vì GitHub giới hạn file git thường ở 100 MB. Folder `.exe/` giữ catalog phiên bản và link/checksum để website liệt kê các bản tải.
+
+## Deploy EdgeOne Pages
+
+- Import repository `lamgameproz-sketch/KodaForge`.
+- Production branch: `main`.
+- Framework preset: Static/Other; build command để trống; output directory `.`.
+- Không cần cài dependencies hay chạy build vì trang dùng HTML/CSS/JS thuần.
+- Installer tải từ GitHub Release, nên Pages chỉ phục vụ trang và metadata nhẹ.
 
 ## Development
 
