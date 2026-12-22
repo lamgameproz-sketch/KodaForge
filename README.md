@@ -2,10 +2,11 @@
 
 Trang tải chính thức của KodaForge.
 
-- Phiên bản ổn định: `v1.0.0`
-- Installer Windows x64: `KodaForge-Setup-v1.0.0.exe`
-- Bộ dữ liệu: `com.kodaforge.desktop`
-- Website: GitHub Pages
+- Installer Windows x64: `KodaForge-Setup-v1.0.0.exe` (GitHub Release asset)
+- CLI, UI, model-provider integration and application systems are based on OpenCode's MIT-licensed open-source project; the Windows installer bundles the official CLI build.
+- Inbox is the default interface layout for new KodaForge profiles; a user-saved layout is respected.
+- Dữ liệu app: `com.kodaforge.desktop`
+- Website: EdgeOne Pages, source repository on GitHub
 
 ## Release
 

@@ -1,4 +1,4 @@
-const RELEASE_ASSET = "https://github.com/lamgameproz-sketch/KodaForge/releases/download/v1.0.0/KodaForge-Setup-2.4.2.exe"
+const RELEASE_ASSET = "https://github.com/lamgameproz-sketch/KodaForge/releases/download/v1.0.0/KodaForge-Setup-v1.0.0.exe"
 
 const releases = [
   {

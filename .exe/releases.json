@@ -1,0 +1,10 @@
+[
+  {
+    "version": "v1.0.0",
+    "filename": "KodaForge-Setup-v1.0.0.exe",
+    "platform": "windows-x64",
+    "download": "https://github.com/lamgameproz-sketch/KodaForge/releases/download/v1.0.0/KodaForge-Setup-v1.0.0.exe",
+    "sha256": "PENDING_REBUILD",
+    "note": "Bản đầu tiên; Inbox là bố cục mặc định cho profile mới."
+  }
+]
