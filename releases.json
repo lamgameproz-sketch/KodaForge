@@ -1,0 +1,13 @@
+[
+  {
+    "version": "v1.0.0",
+    "name": "KodaForge 1.0",
+    "published": "2026-12-22",
+    "channel": "stable",
+    "platform": "windows-x64",
+    "file": ".exe/KodaForge-Setup-v1.0.0.exe",
+    "size": 276170471,
+    "sha256": "097CA4B3A9B3694754FDF9DEAB4AC09925F06DE07783A7B56D56EACBAADD6DBA",
+    "notes": "Bản đầu tiên: nhận diện KodaForge, dữ liệu riêng, updater upstream tắt, installer NSIS Windows 64-bit."
+  }
+]

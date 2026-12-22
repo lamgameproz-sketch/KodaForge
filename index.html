@@ -1,0 +1,116 @@
+<!doctype html>
+<html lang="vi">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#111827">
+  <meta name="description" content="Tải KodaForge — trình lập trình AI độc lập dựa trên OpenCode.">
+  <title>KodaForge — Download</title>
+  <link rel="icon" href="assets/kodaforge-icon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div class="ambient"></div>
+  <header class="nav-shell">
+    <a class="brand" href="#" aria-label="KodaForge">
+      <img src="assets/kodaforge-icon.svg" alt="" width="38" height="38">
+      <span>KodaForge</span>
+    </a>
+    <nav aria-label="Điều hướng chính">
+      <a href="#downloads">Downloads</a>
+      <a href="#versions">Phiên bản</a>
+      <a href="#source">Nguồn mở</a>
+      <a class="github" href="https://github.com/lamgameproz-sketch/KodaForge" target="_blank" rel="noreferrer">GitHub</a>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="hero-copy">
+        <div class="eyebrow"><span></span>KODAFORGE DESKTOP</div>
+        <h1>Lập trình cùng AI.<br><em>Đơn giản hơn.</em></h1>
+        <p class="lead">Môi trường lập trình AI nhanh, gọn và riêng tư — tích hợp provider, terminal, dự án và nhiều công cụ trong một ứng dụng desktop.</p>
+        <div class="hero-actions">
+          <a class="button primary" id="download-latest" href=".exe/KodaForge-Setup-v1.0.0.exe">
+            <span>Tải cho Windows</span>
+            <small id="latest-version">v1.0.0 · 263 MB</small>
+          </a>
+          <a class="button secondary" href="#versions">Xem tất cả phiên bản</a>
+        </div>
+        <p class="compat">Windows 10/11 · 64-bit · Miễn phí · Không cần tài khoản</p>
+      </div>
+
+      <div class="hero-art" aria-label="KodaForge app preview">
+        <div class="window">
+          <div class="window-bar">
+            <span class="dots"><i></i><i></i><i></i></span>
+            <span class="window-title">KodaForge</span>
+            <span class="window-action">+</span>
+          </div>
+          <div class="window-body">
+            <aside>
+              <div class="side-logo"><img src="assets/kodaforge-icon.svg" alt=""></div>
+              <span class="side-active"></span><span></span><span></span><span></span>
+            </aside>
+            <div class="editor">
+              <div class="tabs"><b>main.ts</b><span>app.css</span></div>
+              <div class="code">
+                <span><i>1</i><strong>const</strong> forge = <b>await</b> KodaForge.start({</span>
+                <span><i>2</i>&nbsp;&nbsp;workspace: <q>"./project"</q>,</span>
+                <span><i>3</i>&nbsp;&nbsp;model: <q>"deepseek"</q>,</span>
+                <span><i>4</i>&nbsp;&nbsp;private: <strong>true</strong></span>
+                <span><i>5</i>})</span>
+                <span><i>6</i></span>
+                <span><i>7</i>forge.run(<q>"Build my next idea"</q>)</span>
+              </div>
+              <div class="prompt"><span>Ask KodaForge anything...</span><button>↑</button></div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="features" id="source">
+      <article><span class="feature-icon">◆</span><h3>Dữ liệu riêng</h3><p>Profile, model và session của bạn không bị dùng chung với ứng dụng khác.</p></article>
+      <article><span class="feature-icon">⌁</span><h3>Đóng gói gọn</h3><p>Installer Windows đơn giản, có lối tắt Desktop và Start Menu.</p></article>
+      <article><span class="feature-icon">↗</span><h3>Mở rông dễ dàng</h3><p>Mọi bản release được lưu và tải trực tiếp từ GitHub Releases.</p></article>
+    </section>
+
+    <section class="downloads" id="downloads">
+      <div class="section-heading">
+        <div><span class="kicker">DOWNLOAD</span><h2>Tải KodaForge</h2></div>
+        <div class="platform"><span class="platform-dot"></span>Windows 64-bit</div>
+      </div>
+      <div class="release-card">
+        <div class="release-info">
+          <div class="release-logo"><img src="assets/kodaforge-icon.svg" alt=""></div>
+          <div>
+            <div class="release-name">KodaForge for Windows <span>LATEST</span></div>
+            <p id="release-meta">v1.0.0 · 22/12/2026 · 263 MB</p>
+          </div>
+        </div>
+        <a class="download-now" id="download-card" href=".exe/KodaForge-Setup-v1.0.0.exe"><span>↓</span> Tải xuống</a>
+      </div>
+    </section>
+
+    <section class="versions" id="versions">
+      <div class="section-heading">
+        <div><span class="kicker">ARCHIVE</span><h2>Các phiên bản</h2></div>
+      </div>
+      <div class="version-table" id="version-list"></div>
+    </section>
+
+    <section class="notice">
+      <strong>Bản phân phối độc lập.</strong>
+      KodaForge dựa trên mã nguồn OpenCode theo MIT License. OpenCode và các thương hiệu liên quan thuộc về chủ sở hữu tương ứng.
+    </section>
+  </main>
+
+  <footer>
+    <div class="brand footer-brand"><img src="assets/kodaforge-icon.svg" alt="" width="30"><span>KodaForge</span></div>
+    <p>© 2026 KodaForge contributors</p>
+  </footer>
+
+  <script src="app.js"></script>
+</body>
+</html>
