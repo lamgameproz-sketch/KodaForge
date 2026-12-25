@@ -1,0 +1,93 @@
+/* KodaForge festive overlay: canvas layer + compact mode dock */
+#festive-canvas {
+  position: fixed;
+  inset: 0;
+  z-index: 45;
+  display: block;
+  width: 100%;
+  height: 100%;
+  pointer-events: none;
+}
+
+.festive-dock {
+  --accent-a: #38bdf8;
+  --accent-b: #818cf8;
+  position: fixed;
+  left: max(16px, env(safe-area-inset-left));
+  bottom: max(16px, env(safe-area-inset-bottom));
+  z-index: 80;
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  max-width: calc(100vw - 24px);
+  padding: 5px 6px;
+  border: 1px solid rgba(255, 255, 255, 0.14);
+  border-radius: 999px;
+  background: rgba(15, 23, 42, 0.84);
+  box-shadow: 0 12px 34px rgba(15, 23, 42, 0.26), inset 0 1px 0 rgba(255, 255, 255, 0.12);
+  -webkit-backdrop-filter: blur(14px) saturate(1.3);
+  backdrop-filter: blur(14px) saturate(1.3);
+  color: #fff;
+  font-family: inherit;
+}
+.festive-dock[hidden] { display: none; }
+.festive-dock[data-mode="noel"] { --accent-a: #38bdf8; --accent-b: #818cf8; }
+.festive-dock[data-mode="tet"] { --accent-a: #f59e0b; --accent-b: #ef4444; }
+.festive-dock[data-mode="trungthu"] { --accent-a: #fbbf24; --accent-b: #8b5cf6; }
+.festive-dock[data-mode="off"] { --accent-a: #64748b; --accent-b: #475569; }
+
+.festive-mark {
+  flex: none;
+  padding-left: 8px;
+  color: var(--accent-a);
+  font-size: 12px;
+  line-height: 1;
+  text-shadow: 0 0 12px var(--accent-a);
+}
+.festive-options { display: flex; align-items: center; gap: 2px; }
+.festive-btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 5px;
+  height: 32px;
+  padding: 0 10px;
+  border: 0;
+  border-radius: 999px;
+  background: transparent;
+  color: rgba(255, 255, 255, 0.7);
+  font: inherit;
+  font-size: 11.5px;
+  font-weight: 700;
+  letter-spacing: 0.1px;
+  white-space: nowrap;
+  cursor: pointer;
+  appearance: none;
+  -webkit-appearance: none;
+  transition: background 0.2s ease, color 0.2s ease, box-shadow 0.2s ease, transform 0.2s ease;
+}
+.festive-btn svg { width: 14px; height: 14px; flex: none; }
+.festive-btn:hover { background: rgba(255, 255, 255, 0.1); color: #fff; }
+.festive-btn:active { transform: scale(0.96); }
+.festive-btn:focus-visible { outline: 2px solid #fff; outline-offset: 2px; }
+.festive-btn[aria-pressed="true"] {
+  background: linear-gradient(135deg, var(--accent-a), var(--accent-b));
+  color: #fff;
+  box-shadow: 0 4px 14px rgba(0, 0, 0, 0.28);
+}
+
+@media (max-width: 640px) {
+  .festive-dock {
+    left: max(10px, env(safe-area-inset-left));
+    bottom: max(10px, env(safe-area-inset-bottom));
+    gap: 3px;
+    padding: 4px;
+  }
+  .festive-mark { display: none; }
+  .festive-btn { height: 30px; padding: 0 8px; gap: 4px; font-size: 10.5px; }
+  .festive-btn svg { width: 12px; height: 12px; }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .festive-btn { transition: none; }
+}
+

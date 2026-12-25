@@ -8,8 +8,15 @@
   <title>KodaForge — Download</title>
   <link rel="icon" href="assets/kodaforge-icon.svg" type="image/svg+xml">
   <link rel="stylesheet" href="styles.css">
+  <link rel="stylesheet" href="festive.css">
 </head>
 <body>
+  <canvas id="festive-canvas" aria-hidden="true"></canvas>
+  <div class="festive-dock" id="festive-dock" role="group" aria-label="Hiệu ứng lễ hội" data-mode="off" hidden>
+    <span class="festive-mark" aria-hidden="true">✦</span>
+    <div class="festive-options" id="festive-options"></div>
+  </div>
+
   <div class="ambient"></div>
   <header class="nav-shell">
     <a class="brand" href="#" aria-label="KodaForge">
@@ -112,5 +119,9 @@
   </footer>
 
   <script src="app.js"></script>
+  <script src="festive/engine.js" defer></script>
+  <script src="festive/noel.js" defer></script>
+  <script src="festive/tet.js" defer></script>
+  <script src="festive/trungthu.js" defer></script>
 </body>
 </html>
